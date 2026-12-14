@@ -7,7 +7,7 @@ then merged, ranked by how many models agree, and checked against the actual cod
 ## Install
 
 ```bash
-claude plugin marketplace add UsmanShafaqat007/council-review
+claude plugin marketplace add usmanships/council-review
 claude plugin install council-review@usman-plugins
 ```
 

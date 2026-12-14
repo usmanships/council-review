@@ -3,7 +3,7 @@
   "description": "Multi-model code review: Sonnet, Opus and optionally Fable review the same change independently, then findings are merged, ranked by agreement and checked against the code.",
   "version": "1.0.0",
   "author": { "name": "Muhammad Usman" },
-  "homepage": "https://github.com/UsmanShafaqat007/council-review",
-  "repository": "https://github.com/UsmanShafaqat007/council-review",
+  "homepage": "https://github.com/usmanships/council-review",
+  "repository": "https://github.com/usmanships/council-review",
   "license": "MIT"
 }
