@@ -1,0 +1,12 @@
+{
+  "name": "usman-plugins",
+  "description": "Claude Code plugins by Muhammad Usman",
+  "owner": { "name": "Muhammad Usman" },
+  "plugins": [
+    {
+      "name": "council-review",
+      "source": "./",
+      "description": "Multi-model code review with Sonnet, Opus and optionally Fable"
+    }
+  ]
+}
